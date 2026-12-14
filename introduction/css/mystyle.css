@@ -1,13 +1,12 @@
 .profile {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
     padding: 20px;
 }
 
+
 .section {
-    flex: 1 1 300px;
     padding: 20px;
     background-color: white;
     border-radius: 10px;
@@ -15,15 +14,25 @@
 }
 
 .gallery {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 15px;
+    justify-items: center;
+    align-items: center;
 }
 
 .gallery img {
     max-width: 100%;
     height: auto;
     border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .profile {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
 }
